@@ -1,0 +1,53 @@
+{
+  // 深林苔绿（深色模式）— 低饱和松针夜绿底色 + 柔雾浅绿白字，夜间护眼
+  "id": "eye-care-sage-dark",
+  "label": "Eye-Care Sage · 护眼豆沙绿",
+  "mode": "dark",
+  "seeds": {
+    "background": "#191D1A",
+    "foreground": "#DFE6DF",
+    "primary": "#8DC4A0",
+    "primaryForeground": "#152019",
+    "codeForeground": "#9DD1AE",
+    "sidebar": "#141715",
+    "sidebarStrong": "#101311",
+    "card": "#212622",
+    "cardStrong": "#282E29",
+    "homeGlow": "#8EC2A01A",
+    "border": "#CFE3D21A",
+    "cardBorder": "#CFE3D221",
+    "borderStrong": "#CFE3D230",
+    "cardBorderStrong": "#CFE3D23B",
+    "link": "#7FC0BF",
+    "success": "#8BC793",
+    "warning": "#DBB86E",
+    "error": "#DC827B"
+  },
+  "syntax": {
+    "comment": "#7D9382",
+    "punctuation": "#9BB09F",
+    "keyword": "#86B8CF",
+    "function": "#7FC4B5",
+    "className": "#D8C082",
+    "string": "#99CA96",
+    "number": "#D8B07B",
+    "constant": "#C2A2C9",
+    "builtin": "#82C0BE",
+    "property": "#BBD0BE",
+    "attrName": "#D2B980",
+    "attrValue": "#99CA96",
+    "tag": "#86B8CF",
+    "operator": "#A8BFA9",
+    "variable": "#DCE6DC",
+    "regex": "#CF98A8",
+    "inserted": "#8BC793",
+    "deleted": "#DC827B"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-sage-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

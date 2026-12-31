@@ -1,0 +1,53 @@
+{
+  // 黑曜极光（深色）— 哑光黑曜底色 + 冰青与极光紫冷调光泽，酷炫不刺眼
+  "id": "obsidian-aurora-dark",
+  "label": "Obsidian Aurora · 黑曜极光",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D1017",
+    "foreground": "#DDE5F0",
+    "primary": "#5CE1E6",
+    "primaryForeground": "#081317",
+    "codeForeground": "#7EE8EC",
+    "sidebar": "#090C11",
+    "sidebarStrong": "#06080C",
+    "card": "#141923",
+    "cardStrong": "#1B2230",
+    "homeGlow": "#5CE1E624",
+    "border": "#A8C4E01A",
+    "cardBorder": "#A8C4E022",
+    "borderStrong": "#A8C4E033",
+    "cardBorderStrong": "#A8C4E040",
+    "link": "#6EC8F5",
+    "success": "#6AD6A5",
+    "warning": "#F0C36D",
+    "error": "#F07884"
+  },
+  "syntax": {
+    "comment": "#6F7E96",
+    "punctuation": "#93A4BD",
+    "keyword": "#A78BFA",
+    "function": "#62D5F0",
+    "className": "#78E2B4",
+    "string": "#8CE0AE",
+    "number": "#F0B475",
+    "constant": "#E28CE0",
+    "builtin": "#5CE1E6",
+    "property": "#BCCCE3",
+    "attrName": "#82C8F5",
+    "attrValue": "#8CE0AE",
+    "tag": "#A78BFA",
+    "operator": "#8AA2C4",
+    "variable": "#DDE5F0",
+    "regex": "#F090A8",
+    "inserted": "#6AD6A5",
+    "deleted": "#F07884"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-obsidian-aurora.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

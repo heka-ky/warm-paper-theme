@@ -1,0 +1,53 @@
+{
+  // 曜炭流金（深色）— 哑光碳黑 + 钛银文字 + 熔金琥珀细光，克制高级机械质感
+  "id": "carbon-amber-dark",
+  "label": "Carbon Amber · 曜炭流金",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111113",
+    "foreground": "#E6E3DC",
+    "primary": "#E6B46C",
+    "primaryForeground": "#1A140B",
+    "codeForeground": "#F0C484",
+    "sidebar": "#0C0C0E",
+    "sidebarStrong": "#08080A",
+    "card": "#19191D",
+    "cardStrong": "#212126",
+    "homeGlow": "#E6B46C1F",
+    "border": "#E6D8C31A",
+    "cardBorder": "#E6D8C321",
+    "borderStrong": "#E6D8C333",
+    "cardBorderStrong": "#E6D8C340",
+    "link": "#8AB8E6",
+    "success": "#88C999",
+    "warning": "#EAB965",
+    "error": "#E67E77"
+  },
+  "syntax": {
+    "comment": "#817E78",
+    "punctuation": "#A8A49B",
+    "keyword": "#E6B46C",
+    "function": "#8CBCE6",
+    "className": "#E8CE96",
+    "string": "#9CC9A0",
+    "number": "#EB9B6E",
+    "constant": "#D4A3C9",
+    "builtin": "#82C2BD",
+    "property": "#CFCBC2",
+    "attrName": "#DEBA82",
+    "attrValue": "#9CC9A0",
+    "tag": "#E6A870",
+    "operator": "#BFB8AB",
+    "variable": "#E6E3DC",
+    "regex": "#DE8E8E",
+    "inserted": "#88C999",
+    "deleted": "#E67E77"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-carbon-amber.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

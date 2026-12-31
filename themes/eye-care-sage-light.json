@@ -1,0 +1,53 @@
+{
+  // 护眼豆沙绿（浅色模式）— 柔和青瓷豆沙绿底色 + 深松墨色字，低刺激护眼
+  "id": "eye-care-sage-light",
+  "label": "Eye-Care Sage · 护眼豆沙绿",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F8F2",
+    "foreground": "#243027",
+    "primary": "#467A5E",
+    "primaryForeground": "#FAFDF9",
+    "codeForeground": "#35664C",
+    "sidebar": "#EDF3EA",
+    "sidebarStrong": "#E4ECE0",
+    "card": "#F0F5EE",
+    "cardStrong": "#E9F0E6",
+    "homeGlow": "#9BC2A51F",
+    "border": "#2E4F3818",
+    "cardBorder": "#2E4F381F",
+    "borderStrong": "#24402D33",
+    "cardBorderStrong": "#24402D3D",
+    "link": "#245D73",
+    "success": "#2E6A41",
+    "warning": "#8A5E18",
+    "error": "#9E3430"
+  },
+  "syntax": {
+    "comment": "#5A6E5E",
+    "punctuation": "#4B6151",
+    "keyword": "#2E5A78",
+    "function": "#25615C",
+    "className": "#6E5522",
+    "string": "#326840",
+    "number": "#8A5226",
+    "constant": "#6E446C",
+    "builtin": "#286166",
+    "property": "#3B5744",
+    "attrName": "#695124",
+    "attrValue": "#326840",
+    "tag": "#2E5A78",
+    "operator": "#3F5947",
+    "variable": "#223026",
+    "regex": "#7C425E",
+    "inserted": "#2E6A41",
+    "deleted": "#9E3430"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-sage-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

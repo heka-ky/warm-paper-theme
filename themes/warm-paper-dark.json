@@ -1,0 +1,53 @@
+{
+  // 烘焙暖棕（深色模式）— 暖调可可炭棕底色 + 燕麦羊皮纸柔白字
+  "id": "warm-paper-dark",
+  "label": "Warm Paper · 奶油暖棕",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1E1915",
+    "foreground": "#EDE2D3",
+    "primary": "#D99B66",
+    "primaryForeground": "#211710",
+    "codeForeground": "#E8B282",
+    "sidebar": "#181310",
+    "sidebarStrong": "#130F0C",
+    "card": "#27201B",
+    "cardStrong": "#2F2720",
+    "homeGlow": "#D99B6626",
+    "border": "#E6CEB51F",
+    "cardBorder": "#E6CEB526",
+    "borderStrong": "#E6CEB538",
+    "cardBorderStrong": "#E6CEB545",
+    "link": "#82B8C4",
+    "success": "#94BE88",
+    "warning": "#E3B063",
+    "error": "#E07D70"
+  },
+  "syntax": {
+    "comment": "#8F7E6E",
+    "punctuation": "#B5A392",
+    "keyword": "#DF8E73",
+    "function": "#88BCC7",
+    "className": "#E3B878",
+    "string": "#9EC28E",
+    "number": "#E09F70",
+    "constant": "#CCA0B8",
+    "builtin": "#89B8B4",
+    "property": "#D8C3AE",
+    "attrName": "#DEB27C",
+    "attrValue": "#9EC28E",
+    "tag": "#DF8E73",
+    "operator": "#C7B09B",
+    "variable": "#EDE2D3",
+    "regex": "#D698A2",
+    "inserted": "#94BE88",
+    "deleted": "#E07D70"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
