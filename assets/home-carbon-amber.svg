@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="carbonBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171619"/>
+      <stop offset="50%" stop-color="#121215"/>
+      <stop offset="100%" stop-color="#111113"/>
+    </linearGradient>
+    <radialGradient id="goldHalo" cx="0.5" cy="0.16" r="0.56">
+      <stop offset="0%" stop-color="#E6B46C" stop-opacity="0.22"/>
+      <stop offset="46%" stop-color="#9E6E30" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#111113" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brushedSheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2DEC0" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#E6B46C" stop-opacity="0.09"/>
+      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#111113" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldRibbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6B46C" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#E6B46C" stop-opacity="0.28"/>
+      <stop offset="72%" stop-color="#F5DFB8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E6B46C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arcLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6B46C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F0C886" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#E6B46C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .halo-pulse { animation: haloBreath 20s ease-in-out infinite alternate; }
+    .sheen-glide { animation: glideSheen 24s ease-in-out infinite alternate; }
+    .arc-outer { animation: spinArcA 32s ease-in-out infinite alternate; transform-origin: 800px 760px; }
+    .arc-inner { animation: spinArcB 26s ease-in-out infinite alternate; transform-origin: 800px 760px; }
+    .spark-1 { animation: sparkFloatA 10s ease-in-out infinite; }
+    .spark-2 { animation: sparkFloatB 13s ease-in-out infinite 2s; }
+    .spark-3 { animation: sparkFloatA 15s ease-in-out infinite 4s; }
+
+    @keyframes haloBreath {
+      0% { transform: scale(0.95); opacity: 0.78; }
+      100% { transform: scale(1.06); opacity: 1; }
+    }
+    @keyframes glideSheen {
+      0% { transform: translateX(-60px); opacity: 0.55; }
+      100% { transform: translateX(60px); opacity: 0.95; }
+    }
+    @keyframes spinArcA {
+      0% { transform: rotate(-2deg) scale(0.99); opacity: 0.65; }
+      100% { transform: rotate(2deg) scale(1.01); opacity: 1; }
+    }
+    @keyframes spinArcB {
+      0% { transform: rotate(2deg); opacity: 0.55; }
+      100% { transform: rotate(-2deg); opacity: 0.92; }
+    }
+    @keyframes sparkFloatA {
+      0%, 100% { transform: translateY(0px); opacity: 0.25; }
+      50% { transform: translateY(-20px); opacity: 0.9; }
+    }
+    @keyframes sparkFloatB {
+      0%, 100% { transform: translateY(0px); opacity: 0.85; }
+      50% { transform: translateY(-16px); opacity: 0.22; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Matte carbon canvas -->
+  <rect width="1600" height="1000" fill="url(#carbonBase)"/>
+  <g class="halo-pulse">
+    <rect width="1600" height="1000" fill="url(#goldHalo)"/>
+  </g>
+
+  <!-- Diagonal stealth brushed metallic sheen -->
+  <polygon class="sheen-glide" points="320,0 880,0 1320,760 660,760" fill="url(#brushedSheen)"/>
+
+  <!-- Precision architectural horizon arcs -->
+  <g class="arc-outer">
+    <circle cx="800" cy="760" r="610" fill="none" stroke="url(#arcLine)" stroke-width="1.3"/>
+  </g>
+  <g class="arc-inner">
+    <circle cx="800" cy="760" r="490" fill="none" stroke="url(#goldRibbon)" stroke-width="1.1" stroke-dasharray="14 10"/>
+  </g>
+
+  <!-- Sleek molten-gold sweeping horizon curves -->
+  <path d="M -80 340 C 320 205, 680 340, 1080 215 C 1340 135, 1520 230, 1680 185" fill="none" stroke="url(#goldRibbon)" stroke-width="1.6"/>
+  <path d="M -80 270 C 360 365, 760 155, 1140 275 C 1380 348, 1540 245, 1680 285" fill="none" stroke="#E6B46C" stroke-opacity="0.16" stroke-width="1.1"/>
+
+  <!-- Subtle champagne gold sparks -->
+  <g fill="#F5DFB8">
+    <circle class="spark-1" cx="310" cy="185" r="2"/>
+    <circle class="spark-2" cx="485" cy="140" r="1.5"/>
+    <circle class="spark-3" cx="660" cy="215" r="2.2"/>
+    <circle class="spark-1" cx="835" cy="130" r="1.8"/>
+    <circle class="spark-2" cx="1010" cy="195" r="2.1"/>
+    <circle class="spark-3" cx="1185" cy="148" r="1.6"/>
+    <circle class="spark-1" cx="1360" cy="220" r="1.9"/>
+    <circle class="spark-2" cx="745" cy="285" r="1.5"/>
+    <circle class="spark-3" cx="920" cy="260" r="1.7"/>
+  </g>
+</svg>
