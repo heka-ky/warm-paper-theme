@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="cVoidSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C0E20"/>
+      <stop offset="48%" stop-color="#14132E"/>
+      <stop offset="82%" stop-color="#1D153B"/>
+      <stop offset="100%" stop-color="#111024"/>
+    </linearGradient>
+    <radialGradient id="cNebulaA" cx="0.34" cy="0.28" r="0.54">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.38"/>
+      <stop offset="45%" stop-color="#4338CA" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#14132E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cNebulaB" cx="0.72" cy="0.26" r="0.5">
+      <stop offset="0%" stop-color="#C026D3" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#5B21B6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#14132E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cNebulaLow" cx="0.5" cy="0.78" r="0.48">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14132E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cCrystalGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F5D0FE" stop-opacity="0.82"/>
+      <stop offset="42%" stop-color="#D946EF" stop-opacity="0.45"/>
+      <stop offset="76%" stop-color="#7E22CE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#14132E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cGatewayGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#14132E" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 极轻微边缘暗角，不再压暗画面 -->
+    <radialGradient id="cVig" cx="0.5" cy="0.48" r="0.78">
+      <stop offset="65%" stop-color="#060710" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#060710" stop-opacity="0.18"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .cn-neb-a { animation: cnBreathA 16s ease-in-out infinite alternate; }
+    .cn-neb-b { animation: cnBreathB 20s ease-in-out infinite alternate; }
+    .cn-s1 { animation: cnTwA 3.6s ease-in-out infinite; }
+    .cn-s2 { animation: cnTwB 4.8s ease-in-out infinite 1.2s; }
+    .cn-s3 { animation: cnTwA 5.6s ease-in-out infinite 2.4s; }
+    .cn-meteor-1 { animation: cnShootA 11s linear infinite; }
+    .cn-meteor-2 { animation: cnShootB 15s linear infinite 5.5s; }
+    .cn-crystal-bob { animation: cnBob 3.2s ease-in-out infinite alternate; }
+    .cn-crystal-pulse { animation: cnPulse 2.4s ease-in-out infinite alternate; }
+    .cn-gw-pulse { animation: cnPulse 3.6s ease-in-out infinite alternate; }
+    .cn-dragon { animation: cnDragon 26s linear infinite; }
+    .cp-1 { animation: cpRiseFast 7s linear infinite; }
+    .cp-2 { animation: cpRiseSlow 9.5s linear infinite -2.2s; }
+    .cp-3 { animation: cpRiseFast 8.2s linear infinite -4.5s; }
+    .cp-4 { animation: cpRiseSlow 11s linear infinite -6.1s; }
+    .cp-5 { animation: cpRiseDiag 8.8s linear infinite -3.3s; }
+
+    @keyframes cnBreathA {
+      0% { opacity: 0.68; transform: translate(-24px, -12px) scale(0.96); }
+      100% { opacity: 1; transform: translate(24px, 14px) scale(1.06); }
+    }
+    @keyframes cnBreathB {
+      0% { opacity: 0.96; transform: translate(22px, 10px) scale(1.04); }
+      100% { opacity: 0.58; transform: translate(-22px, -12px) scale(0.95); }
+    }
+    @keyframes cnTwA {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 1; }
+    }
+    @keyframes cnTwB {
+      0%, 100% { opacity: 0.96; }
+      50% { opacity: 0.22; }
+    }
+    @keyframes cnShootA {
+      0%, 72% { transform: translate(0px, 0px); opacity: 0; }
+      74% { opacity: 1; }
+      84% { transform: translate(-540px, 270px); opacity: 0; }
+      100% { transform: translate(-540px, 270px); opacity: 0; }
+    }
+    @keyframes cnShootB {
+      0%, 76% { transform: translate(0px, 0px); opacity: 0; }
+      78% { opacity: 0.92; }
+      88% { transform: translate(-480px, 220px); opacity: 0; }
+      100% { transform: translate(-480px, 220px); opacity: 0; }
+    }
+    @keyframes cnBob {
+      0% { transform: translateY(4px); }
+      100% { transform: translateY(-20px); }
+    }
+    @keyframes cnPulse {
+      0% { opacity: 0.62; }
+      100% { opacity: 1; }
+    }
+    @keyframes cnDragon {
+      0% { transform: translate(1720px, 190px); opacity: 0; }
+      8% { opacity: 0.85; }
+      90% { opacity: 0.78; }
+      100% { transform: translate(-240px, 130px); opacity: 0; }
+    }
+    @keyframes cpRiseFast {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      14% { opacity: 0.96; }
+      82% { opacity: 0.72; }
+      100% { transform: translate(22px, -460px); opacity: 0; }
+    }
+    @keyframes cpRiseSlow {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      16% { opacity: 0.9; }
+      80% { opacity: 0.62; }
+      100% { transform: translate(-26px, -540px); opacity: 0; }
+    }
+    @keyframes cpRiseDiag {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      15% { opacity: 0.95; }
+      82% { opacity: 0.68; }
+      100% { transform: translate(38px, -490px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Brighter midnight-violet End sky -->
+  <rect width="1600" height="1000" fill="url(#cVoidSky)"/>
+
+  <!-- Vivid breathing purple/magenta nebulae -->
+  <g class="cn-neb-a"><rect width="1600" height="1000" fill="url(#cNebulaA)"/></g>
+  <g class="cn-neb-b"><rect width="1600" height="1000" fill="url(#cNebulaB)"/></g>
+  <rect width="1600" height="1000" fill="url(#cNebulaLow)"/>
+
+  <!-- Rich twinkling pixel starfield (white, lilac, magenta, ice blue) -->
+  <g fill="#E8EDFF">
+    <rect class="cn-s1" x="260" y="92" width="6" height="6"/>
+    <rect class="cn-s2" x="390" y="168" width="8" height="8"/>
+    <rect class="cn-s3" x="515" y="76" width="6" height="6"/>
+    <rect class="cn-s1" x="640" y="138" width="8" height="8"/>
+    <rect class="cn-s2" x="775" y="64" width="6" height="6"/>
+    <rect class="cn-s3" x="910" y="128" width="8" height="8"/>
+    <rect class="cn-s1" x="1045" y="82" width="6" height="6"/>
+    <rect class="cn-s2" x="1185" y="152" width="8" height="8"/>
+    <rect class="cn-s3" x="1310" y="96" width="6" height="6"/>
+    <rect class="cn-s1" x="340" y="292" width="6" height="6"/>
+    <rect class="cn-s2" x="580" y="254" width="6" height="6"/>
+    <rect class="cn-s3" x="840" y="232" width="6" height="6"/>
+    <rect class="cn-s1" x="1120" y="268" width="6" height="6"/>
+    <rect class="cn-s2" x="455" y="420" width="6" height="6"/>
+    <rect class="cn-s3" x="720" y="388" width="6" height="6"/>
+    <rect class="cn-s1" x="980" y="346" width="6" height="6"/>
+  </g>
+  <g fill="#E879F9">
+    <rect class="cn-s2" x="310" y="128" width="6" height="6"/>
+    <rect class="cn-s3" x="695" y="182" width="8" height="8"/>
+    <rect class="cn-s1" x="965" y="198" width="6" height="6"/>
+    <rect class="cn-s2" x="1245" y="118" width="8" height="8"/>
+    <rect class="cn-s3" x="520" y="340" width="6" height="6"/>
+    <rect class="cn-s1" x="880" y="318" width="6" height="6"/>
+    <rect class="cn-s2" x="1195" y="312" width="6" height="6"/>
+    <rect class="cn-s3" x="630" y="492" width="6" height="6"/>
+  </g>
+  <g fill="#C4B5FD">
+    <rect class="cn-s3" x="440" y="118" width="6" height="6"/>
+    <rect class="cn-s1" x="820" y="156" width="6" height="6"/>
+    <rect class="cn-s2" x="1090" y="114" width="6" height="6"/>
+    <rect class="cn-s3" x="1355" y="218" width="6" height="6"/>
+    <rect class="cn-s1" x="280" y="496" width="6" height="6"/>
+    <rect class="cn-s2" x="780" y="520" width="6" height="6"/>
+    <rect class="cn-s3" x="1050" y="548" width="6" height="6"/>
+  </g>
+
+  <!-- Two staggered pixel shooting stars -->
+  <g class="cn-meteor-1">
+    <rect x="1260" y="100" width="10" height="10" fill="#FAE8FF"/>
+    <rect x="1270" y="94" width="14" height="8" fill="#E879F9" fill-opacity="0.88"/>
+    <rect x="1284" y="88" width="18" height="6" fill="#A855F7" fill-opacity="0.62"/>
+    <rect x="1302" y="80" width="26" height="4" fill="#7E22CE" fill-opacity="0.34"/>
+  </g>
+  <g class="cn-meteor-2">
+    <rect x="1080" y="160" width="8" height="8" fill="#F5D0FE"/>
+    <rect x="1088" y="156" width="12" height="6" fill="#C084FC" fill-opacity="0.82"/>
+    <rect x="1100" y="150" width="18" height="4" fill="#9333EA" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Distant Ender Dragon pixel silhouette with glowing eyes -->
+  <g class="cn-dragon" fill="#2A1F4A">
+    <rect x="28" y="0" width="42" height="14"/>
+    <rect x="42" y="14" width="32" height="10"/>
+    <rect x="0" y="30" width="24" height="10"/>
+    <rect x="22" y="28" width="18" height="8"/>
+    <rect x="4" y="32" width="6" height="4" fill="#F0ABFC"/>
+    <rect x="36" y="26" width="48" height="14"/>
+    <rect x="84" y="30" width="24" height="8"/>
+    <rect x="108" y="32" width="22" height="6"/>
+    <rect x="44" y="40" width="38" height="14"/>
+    <rect x="54" y="54" width="28" height="10"/>
+  </g>
+
+  <!-- Floating End Stone Island + End City + Glowing End Gateway (right-inner safe zone) -->
+  <g>
+    <rect x="970" y="540" width="210" height="22" fill="#5D594B"/>
+    <rect x="994" y="562" width="162" height="20" fill="#46433A"/>
+    <rect x="1024" y="582" width="102" height="18" fill="#32302B"/>
+    <rect x="1050" y="600" width="50" height="16" fill="#23221F"/>
+    <!-- Purpur tower -->
+    <rect x="1058" y="438" width="42" height="102" fill="#3A2850"/>
+    <rect x="1050" y="416" width="58" height="22" fill="#4E356B"/>
+    <rect x="1058" y="400" width="42" height="16" fill="#3A2850"/>
+    <rect class="cn-gw-pulse" x="1066" y="468" width="10" height="14" fill="#E879F9"/>
+    <rect class="cn-gw-pulse" x="1082" y="468" width="10" height="14" fill="#E879F9"/>
+    <rect class="cn-gw-pulse" x="1072" y="424" width="14" height="10" fill="#FAE8FF"/>
+    <!-- Glowing End Gateway -->
+    <g class="cn-gw-pulse">
+      <circle cx="932" cy="482" r="44" fill="url(#cGatewayGlow)"/>
+      <rect x="922" y="456" width="20" height="18" fill="#231E33"/>
+      <rect x="922" y="492" width="20" height="18" fill="#231E33"/>
+      <rect x="916" y="474" width="32" height="18" fill="#4C1D95"/>
+      <rect x="922" y="476" width="20" height="14" fill="#E879F9"/>
+      <rect x="926" y="480" width="12" height="6" fill="#FAE8FF"/>
+    </g>
+  </g>
+
+  <!-- Center-left small End Stone island + Chorus plant -->
+  <g>
+    <rect x="615" y="618" width="120" height="18" fill="#545145"/>
+    <rect x="635" y="636" width="80" height="16" fill="#3D3B33"/>
+    <rect x="657" y="652" width="36" height="14" fill="#2A2924"/>
+    <rect x="670" y="572" width="10" height="46" fill="#382347"/>
+    <rect x="652" y="572" width="18" height="10" fill="#382347"/>
+    <rect x="652" y="550" width="10" height="22" fill="#382347"/>
+    <rect x="648" y="538" width="18" height="14" fill="#7E4299"/>
+    <rect x="670" y="558" width="16" height="14" fill="#6D3687"/>
+  </g>
+
+  <!-- Left Obsidian Pillar + Bright Pulsing End Crystal (safe inside narrow panes!) -->
+  <g>
+    <rect x="290" y="460" width="90" height="540" fill="#171226"/>
+    <rect x="290" y="460" width="14" height="540" fill="#241C3B"/>
+    <rect x="364" y="460" width="16" height="540" fill="#0D0A17"/>
+    <rect x="304" y="448" width="62" height="12" fill="#3C394A"/>
+    <g class="cn-crystal-bob">
+      <circle class="cn-crystal-pulse" cx="335" cy="390" r="96" fill="url(#cCrystalGlow)"/>
+      <rect x="309" y="364" width="52" height="52" fill="none" stroke="#F8FAFC" stroke-opacity="0.82" stroke-width="4" transform="rotate(45 335 390)"/>
+      <rect class="cn-crystal-pulse" x="319" y="374" width="32" height="32" fill="#E879F9" transform="rotate(45 335 390)"/>
+      <rect x="326" y="381" width="18" height="18" fill="#FAE8FF" transform="rotate(45 335 390)"/>
+    </g>
+  </g>
+
+  <!-- Right Obsidian Pillar + Chorus Tree -->
+  <g>
+    <rect x="1250" y="560" width="76" height="440" fill="#161124"/>
+    <rect x="1250" y="560" width="12" height="440" fill="#231B3A"/>
+    <rect x="1202" y="612" width="12" height="90" fill="#321F42"/>
+    <rect x="1214" y="612" width="20" height="12" fill="#321F42"/>
+    <rect x="1224" y="578" width="12" height="34" fill="#321F42"/>
+    <rect x="1186" y="592" width="16" height="12" fill="#321F42"/>
+    <rect x="1182" y="574" width="18" height="18" fill="#733B8F"/>
+    <rect x="1220" y="560" width="20" height="18" fill="#8645A8"/>
+  </g>
+
+  <!-- Abundant bright rising pixel Ender Particles across full pane -->
+  <g>
+    <rect class="cp-1" x="260" y="820" width="8" height="8" fill="#F0ABFC"/>
+    <rect class="cp-2" x="325" y="760" width="6" height="6" fill="#D946EF"/>
+    <rect class="cp-3" x="395" y="890" width="8" height="8" fill="#C084FC"/>
+    <rect class="cp-4" x="455" y="710" width="6" height="6" fill="#E879F9"/>
+    <rect class="cp-5" x="510" y="840" width="8" height="8" fill="#F5D0FE"/>
+    <rect class="cp-1" x="570" y="920" width="6" height="6" fill="#D946EF"/>
+    <rect class="cp-2" x="635" y="780" width="8" height="8" fill="#E879F9"/>
+    <rect class="cp-3" x="695" y="860" width="6" height="6" fill="#A855F7"/>
+    <rect class="cp-4" x="755" y="730" width="8" height="8" fill="#F0ABFC"/>
+    <rect class="cp-5" x="815" y="900" width="6" height="6" fill="#C084FC"/>
+    <rect class="cp-1" x="875" y="790" width="8" height="8" fill="#E879F9"/>
+    <rect class="cp-2" x="935" y="850" width="6" height="6" fill="#F5D0FE"/>
+    <rect class="cp-3" x="995" y="700" width="8" height="8" fill="#D946EF"/>
+    <rect class="cp-4" x="1060" y="830" width="6" height="6" fill="#C084FC"/>
+    <rect class="cp-5" x="1125" y="910" width="8" height="8" fill="#E879F9"/>
+    <rect class="cp-1" x="1190" y="740" width="6" height="6" fill="#F0ABFC"/>
+    <rect class="cp-2" x="1255" y="870" width="8" height="8" fill="#D946EF"/>
+    <rect class="cp-3" x="1315" y="780" width="6" height="6" fill="#E879F9"/>
+    <!-- Mid-upper layer so particles are constantly visible in upper half too -->
+    <rect class="cp-4" x="355" y="540" width="6" height="6" fill="#F5D0FE"/>
+    <rect class="cp-5" x="490" y="580" width="8" height="8" fill="#E879F9"/>
+    <rect class="cp-1" x="620" y="510" width="6" height="6" fill="#C084FC"/>
+    <rect class="cp-2" x="770" y="560" width="8" height="8" fill="#F0ABFC"/>
+    <rect class="cp-3" x="910" y="530" width="6" height="6" fill="#D946EF"/>
+    <rect class="cp-4" x="1030" y="580" width="8" height="8" fill="#E879F9"/>
+    <rect class="cp-5" x="1165" y="520" width="6" height="6" fill="#F5D0FE"/>
+    <rect class="cp-2" x="425" y="640" width="6" height="6" fill="#A855F7"/>
+    <rect class="cp-3" x="835" y="620" width="8" height="8" fill="#E879F9"/>
+    <rect class="cp-1" x="1105" y="650" width="6" height="6" fill="#C084FC"/>
+  </g>
+
+  <!-- Minimal edge vignette only -->
+  <rect width="1600" height="1000" fill="url(#cVig)"/>
+</svg>
