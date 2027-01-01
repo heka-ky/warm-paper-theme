@@ -1,0 +1,58 @@
+{
+  // 方块世界（白天主世界）— 官方草方块 #4E8B3D / 绿宝石 #22B573 / 青金石 / 樱花 / 金锭配色 + 3D 光影体素壁纸
+  "id": "blockcraft-light",
+  "label": "Blockcraft · 方块世界",
+  "mode": "light",
+  "seeds": {
+    "background": "#EEF4EC",
+    "foreground": "#1F2B21",
+    "primary": "#4E8B3D",
+    "primaryForeground": "#FAFDF8",
+    "codeForeground": "#2D6A3E",
+    "sidebar": "#E4EDE1",
+    "sidebarStrong": "#D8E5D4",
+    "card": "#F5FAF3",
+    "cardStrong": "#EBF4E8",
+    "homeGlow": "#5DD9D92B",
+    "border": "#2B46301C",
+    "cardBorder": "#2B463024",
+    "borderStrong": "#20382438",
+    "cardBorderStrong": "#20382442",
+    "link": "#1F6B8C",
+    "success": "#228554",
+    "warning": "#9E6614",
+    "error": "#B3392E"
+  },
+  "syntax": {
+    "comment": "#5D7060",
+    "punctuation": "#4D6151",
+    "keyword": "#1F6B8C",
+    "function": "#227A63",
+    "className": "#946218",
+    "string": "#3E7A32",
+    "number": "#B05523",
+    "constant": "#7D4491",
+    "builtin": "#1E7485",
+    "property": "#344F39",
+    "attrName": "#8A5B1A",
+    "attrValue": "#3E7A32",
+    "tag": "#1F6B8C",
+    "operator": "#435947",
+    "variable": "#1F2B21",
+    "regex": "#A63D5B",
+    "inserted": "#228554",
+    "deleted": "#B3392E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/mc-day.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mc-day.jpg",
+      "rendering": "auto",
+      "opacity": 0.16
+    }
+  }
+}

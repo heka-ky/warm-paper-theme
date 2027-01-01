@@ -1,0 +1,58 @@
+{
+  // 末地星空（深色极护眼）— 深空黑、午夜蓝与低饱和暗紫，代码与文字清晰柔和
+  "id": "end-void-dark",
+  "label": "End Void · 末地星空",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0C14",
+    "foreground": "#D7DAEA",
+    "primary": "#A78BFA",
+    "primaryForeground": "#120E24",
+    "codeForeground": "#C4B5FD",
+    "sidebar": "#08090F",
+    "sidebarStrong": "#05060A",
+    "card": "#131524",
+    "cardStrong": "#1A1D30",
+    "homeGlow": "#7C3AED1F",
+    "border": "#A5B4FC18",
+    "cardBorder": "#A5B4FC20",
+    "borderStrong": "#A5B4FC30",
+    "cardBorderStrong": "#A5B4FC3D",
+    "link": "#8AB4F8",
+    "success": "#6CC9A3",
+    "warning": "#E6C27A",
+    "error": "#E07E98"
+  },
+  "syntax": {
+    "comment": "#6F7694",
+    "punctuation": "#8E95B5",
+    "keyword": "#B392F0",
+    "function": "#82B4F5",
+    "className": "#D8C698",
+    "string": "#82C9A8",
+    "number": "#DFAC82",
+    "constant": "#D494E8",
+    "builtin": "#7EBFE0",
+    "property": "#BFC5E0",
+    "attrName": "#C4B5FD",
+    "attrValue": "#82C9A8",
+    "tag": "#B392F0",
+    "operator": "#8C95BA",
+    "variable": "#D7DAEA",
+    "regex": "#DE8EB0",
+    "inserted": "#6CC9A3",
+    "deleted": "#E07E98"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-end-void.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-end-void.svg",
+      "rendering": "pixelated",
+      "opacity": 0.92
+    }
+  }
+}

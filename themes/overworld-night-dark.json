@@ -1,0 +1,58 @@
+{
+  // 静谧主世界夜幕（深色护眼）— 深靛蓝午夜底色 + 温润灯笼暖黄 + 柔粉樱花与月光河青点缀
+  "id": "overworld-night-dark",
+  "label": "Overworld Night · 静谧主世界",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1320",
+    "foreground": "#DDE4F0",
+    "primary": "#EAB96B",
+    "primaryForeground": "#1A140B",
+    "codeForeground": "#8ED1E8",
+    "sidebar": "#0A0E18",
+    "sidebarStrong": "#070A12",
+    "card": "#171E30",
+    "cardStrong": "#1F2840",
+    "homeGlow": "#EAB96B22",
+    "border": "#B8C8E81A",
+    "cardBorder": "#B8C8E822",
+    "borderStrong": "#B8C8E833",
+    "cardBorderStrong": "#B8C8E840",
+    "link": "#7AB8E8",
+    "success": "#7FC48E",
+    "warning": "#EAB96B",
+    "error": "#E07E88"
+  },
+  "syntax": {
+    "comment": "#74819C",
+    "punctuation": "#9AA6BE",
+    "keyword": "#82B4F0",
+    "function": "#7CD4C8",
+    "className": "#E8C078",
+    "string": "#8AC994",
+    "number": "#E8A074",
+    "constant": "#D49FD6",
+    "builtin": "#76C8E2",
+    "property": "#C4CFE2",
+    "attrName": "#E6BD7A",
+    "attrValue": "#8AC994",
+    "tag": "#82B4F0",
+    "operator": "#94A6C4",
+    "variable": "#DDE4F0",
+    "regex": "#E696AE",
+    "inserted": "#7FC48E",
+    "deleted": "#E07E88"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-overworld-night.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-overworld-night.svg",
+      "rendering": "pixelated",
+      "opacity": 0.82
+    }
+  }
+}

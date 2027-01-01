@@ -1,0 +1,58 @@
+{
+  // 幽暗下界（深色护眼）— 深玄武岩灰黑底色 + 暗绯红暖雾 + 柔和灵魂青蓝点缀，温润耐看
+  "id": "nether-cozy-dark",
+  "label": "Nether Cozy · 幽暗下界",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121012",
+    "foreground": "#E2DBD5",
+    "primary": "#66C9CE",
+    "primaryForeground": "#0D1A1C",
+    "codeForeground": "#88D6D8",
+    "sidebar": "#0C0B0E",
+    "sidebarStrong": "#08070A",
+    "card": "#1C181B",
+    "cardStrong": "#251F23",
+    "homeGlow": "#9E443824",
+    "border": "#E2CFC81A",
+    "cardBorder": "#E2CFC822",
+    "borderStrong": "#E2CFC833",
+    "cardBorderStrong": "#E2CFC840",
+    "link": "#74C6CE",
+    "success": "#7CC4A0",
+    "warning": "#DF9E64",
+    "error": "#D97570"
+  },
+  "syntax": {
+    "comment": "#827875",
+    "punctuation": "#A89E98",
+    "keyword": "#CF8074",
+    "function": "#74C6CE",
+    "className": "#DFAC74",
+    "string": "#82C4A2",
+    "number": "#DF9B68",
+    "constant": "#BFA0CC",
+    "builtin": "#6EC0C4",
+    "property": "#CFC5BE",
+    "attrName": "#DFA878",
+    "attrValue": "#82C4A2",
+    "tag": "#CF8074",
+    "operator": "#B3A69E",
+    "variable": "#E2DBD5",
+    "regex": "#D48894",
+    "inserted": "#7CC4A0",
+    "deleted": "#D97570"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-nether-cozy.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-nether-cozy.svg",
+      "rendering": "pixelated",
+      "opacity": 0.82
+    }
+  }
+}

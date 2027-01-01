@@ -1,0 +1,58 @@
+{
+  // 方块世界（夜晚星空村庄与下界传送门）— 黑曜石/深板岩夜空 + 钻石青 #5DD9D9 / 绿宝石 #22B573 / 传送门紫 / 灯笼琥珀 + 3D 光影体素壁纸
+  "id": "blockcraft-dark",
+  "label": "Blockcraft · 方块世界",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121622",
+    "foreground": "#E5EBF5",
+    "primary": "#5DD9D9",
+    "primaryForeground": "#0A171C",
+    "codeForeground": "#5BE0A5",
+    "sidebar": "#0D101A",
+    "sidebarStrong": "#090B12",
+    "card": "#1A2030",
+    "cardStrong": "#222A3E",
+    "homeGlow": "#A855F72B",
+    "border": "#B8CCE81C",
+    "cardBorder": "#B8CCE824",
+    "borderStrong": "#B8CCE836",
+    "cardBorderStrong": "#B8CCE845",
+    "link": "#5DD9D9",
+    "success": "#3CD08A",
+    "warning": "#F2BD57",
+    "error": "#F07070"
+  },
+  "syntax": {
+    "comment": "#7685A0",
+    "punctuation": "#9AA8C2",
+    "keyword": "#C084FC",
+    "function": "#5DD9D9",
+    "className": "#F2C66D",
+    "string": "#5BE09B",
+    "number": "#F59E64",
+    "constant": "#D896FF",
+    "builtin": "#5BCDE8",
+    "property": "#C8D5EA",
+    "attrName": "#EDC06B",
+    "attrValue": "#5BE09B",
+    "tag": "#C084FC",
+    "operator": "#92A8C7",
+    "variable": "#E5EBF5",
+    "regex": "#F284A5",
+    "inserted": "#3CD08A",
+    "deleted": "#F07070"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/mc-night.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mc-night.jpg",
+      "rendering": "auto",
+      "opacity": 0.22
+    }
+  }
+}
